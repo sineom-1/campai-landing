@@ -14,7 +14,9 @@ export const siteConfig = {
   support: {
     wechat: 'CampAI_Helper',
     qq: '888888888',
-    hours: '每日 09:00–23:30',
+    runDays: '工作日/周末',
+    hours: '09:00–23:30',
+    warranty: '有效期内异常包补换/按天折算',
     wechatQr: 'https://placehold.co/280x280/ffffff/111318?text=WeChat+QR',
     qqQr: 'https://placehold.co/280x280/ffffff/111318?text=QQ+Group+QR',
   },

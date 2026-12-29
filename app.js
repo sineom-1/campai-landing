@@ -6,7 +6,7 @@ const setText = (selector, value) => $$(selector).forEach((el) => { el.textConte
 
 setText('[data-brand-en]', siteConfig.brand.en); setText('[data-brand-zh]', siteConfig.brand.zh); setText('[data-badge]', siteConfig.badge);
 setText('[data-mirror-price]', siteConfig.mirror.price); setText('[data-topup-price]', siteConfig.topup.price); setText('[data-mirror-models]', siteConfig.mirror.models);
-setText('[data-wechat]', siteConfig.support.wechat); setText('[data-qq]', siteConfig.support.qq); setText('[data-hours]', siteConfig.support.hours);
+setText('[data-wechat]', siteConfig.support.wechat); setText('[data-qq]', siteConfig.support.qq); setText('[data-run-days]', siteConfig.support.runDays); setText('[data-hours]', siteConfig.support.hours); setText('[data-warranty]', siteConfig.support.warranty);
 $('[data-mirror-link]').href = siteConfig.mirror.url; $('[data-topup-link]').href = siteConfig.topup.url;
 $('[data-wechat-qr]').src = siteConfig.support.wechatQr; $('[data-qq-qr]').src = siteConfig.support.qqQr;
 
@@ -22,7 +22,7 @@ const steps = { mirror: [['01', '选个合适档位', '点击进入省心直连�
 function renderSteps(type) { $('#steps-grid').innerHTML = steps[type].map(([n, title, body]) => `<article class="step"><div class="step-number">${n}</div><h3>${title}</h3><p>${body}</p></article>`).join(''); }
 renderSteps('mirror'); $$('.tab').forEach((tab) => tab.addEventListener('click', () => { $$('.tab').forEach((t) => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); }); tab.classList.add('active'); tab.setAttribute('aria-selected', 'true'); renderSteps(tab.dataset.tab); }));
 
-const faq = [['省心直连版（镜像站）和官网回答质量一样吗？','底层均接入对应顶级模型能力，日常写论文、查资料、改代码、练英语体验几乎一致，最大差别在于直连版省去了复杂的网络配置和海外账号注册门槛，性价比也更高。'],['手机和 iPad 上能用吗？需要下载软件吗？','省心直连版打开手机/平板/电脑浏览器就能直接用，不用装任何复杂软件；官方代充版升级后可在官网网页或官方正版 App 上使用。'],['我一点都不懂技术，买了不会操作怎么办？','放心！每个站点都有极简图文步骤，实在卡壳直接加页面底部的学长微信或进校园 QQ 群，1 分钟手把手帮你配好。'],['官方代充会泄露我的聊天记录或容易封号吗？','官方代充是为你自己的官网账号完成合规订阅充值，聊天记录保存在你个人官方账号内；同时下单页会附带清晰的使用注意事项，帮你避开常见风控误区。'],['我现在先用省心直连版，以后能换成官方代充吗？','完全可以，两个服务本身就是互补设计。很多同学都是大一大二先用省心直连版，到做毕设、发论文或重度开发时再按需升级官方代充。'],['遇到打不开、掉线或订单异常怎么联系售后？',`在页面底部扫码添加学长微信，或在校园 QQ 群内直接 @ 管理员并附上订单号，${siteConfig.support.hours}及时响应处理。`]];
+const faq = [['省心直连版（镜像站）和官网回答质量一样吗？','底层均接入对应顶级模型能力，日常写论文、查资料、改代码、练英语体验几乎一致，最大差别在于直连版省去了复杂的网络配置和海外账号注册门槛，性价比也更高。'],['手机和 iPad 上能用吗？需要下载软件吗？','省心直连版打开手机/平板/电脑浏览器就能直接用，不用装任何复杂软件；官方代充版升级后可在官网网页或官方正版 App 上使用。'],['我一点都不懂技术，买了不会操作怎么办？','放心！每个站点都有极简图文步骤，实在卡壳直接加页面底部的学长微信或进校园 QQ 群，1 分钟手把手帮你配好。'],['官方代充会泄露我的聊天记录或容易封号吗？','官方代充是为你自己的官网账号完成合规订阅充值，聊天记录保存在你个人官方账号内；同时下单页会附带清晰的使用注意事项，帮你避开常见风控误区。'],['我现在先用省心直连版，以后能换成官方代充吗？','完全可以，两个服务本身就是互补设计。很多同学都是大一大二先用省心直连版，到做毕设、发论文或重度开发时再按需升级官方代充。'],['遇到打不开、掉线或订单异常怎么联系售后？',`在页面底部扫码添加学长微信，或在校园 QQ 群内直接 @ 管理员并附上订单号，${siteConfig.support.runDays} ${siteConfig.support.hours}及时响应处理。`]];
 $('#faq-list').innerHTML = faq.map(([q,a], i) => `<div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Q：${q}</span><span>＋</span></button><div class="faq-answer">A：${a}</div></div>`).join('');
 $('#faq-list').addEventListener('click', (event) => { const button = event.target.closest('.faq-question'); if (!button) return; const item = button.parentElement; const open = item.classList.toggle('open'); button.setAttribute('aria-expanded', String(open)); button.querySelector('span:last-child').textContent = open ? '−' : '＋'; });
 
