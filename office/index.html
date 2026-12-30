@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="WorkAI 职效 AI，面向写字楼职场人的 AI 工具选型、免配置直连与官方原版代充服务导览。" />
+  <title>WorkAI · 职效 AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="WorkAI 职效 AI 首页"><span class="brand-mark">W</span><span><strong data-brand-en>WorkAI</strong><small data-brand-zh>职效 AI</small></span></a>
+    <nav class="pill-nav" aria-label="页面导航"><a href="#router">选方案</a><a href="#steps">怎么用</a><a href="#support">找客服</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-art">
+        <img src="../assets/office-ai-hero.jpg" alt="暮色下的现代写字楼玻璃幕墙与暖光办公层" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <div class="eyebrow"><i></i><span data-badge></span></div>
+          <h1 id="hero-title">让每个职场人<br /><em>开箱即用顶级 AI</em></h1>
+          <p class="hero-copy">公司网络受限、不想折腾配置？选<strong>办公直连版</strong>，浏览器打开就能干活。已有官网账号？选<strong>官方原版代充</strong>，免外币卡直充个人号。</p>
+          <div class="hero-actions"><a class="button primary" href="#router" data-route="mirror"><span>办公直连 · 免配置即用（<span data-mirror-price></span>起）</span><span aria-hidden="true">↓</span></a><a class="button secondary" href="#router" data-route="topup"><span>已有官网号 · 去官方代充（<span data-topup-price></span>起）</span><span aria-hidden="true">↓</span></a></div>
+          <p class="hero-hint">不确定哪种更适合办公？往下滑 10 秒快速匹配 ↓</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section router-section" id="router" aria-labelledby="router-title">
+      <div class="wrap"><div class="section-heading"><p class="kicker">QUICK ROUTER</p><h2 id="router-title">10 秒帮你选：哪种更适合你的工作流？</h2><p>回答两个小问题，快速匹配最省心的使用方案。</p></div>
+        <div class="quiz-card" id="quiz" aria-live="polite"><div class="quiz-progress"><span class="progress-dot active"></span><span class="progress-line"></span><span class="progress-dot"></span></div><h3 id="question-title">你目前在公司电脑或手机上能直接打开 ChatGPT / Claude 官网吗？</h3><div class="quiz-options" id="quiz-options"><button type="button" data-answer="blocked">打不开 / 公司网络受限，不想折腾配置</button><button type="button" data-answer="open">可以顺畅打开，且已有自己的官网账号</button></div><div class="quiz-next" id="quiz-next"></div></div>
+        <div class="recommendation" id="recommendation" hidden></div>
+        <div class="plan-grid" id="plans">
+          <article class="plan-card featured" data-plan="mirror"><div class="plan-tag warm">职场首选 · 0 配置直连</div><h3>办公直连版 <small>（免代理网页直连）</small></h3><p class="plan-lead">不用装软件，不用折腾网络与海外号，公司电脑浏览器打开就能用。</p><div class="price"><strong data-mirror-price></strong><span>/ 天起 · 支持天/周/月/季卡灵活选</span></div><ul><li><b>网络要求</b>公司 Wi-Fi / 手机 5G 直接访问</li><li><b>账号准备</b>无需自己注册海外号，开通即用</li><li><b>支持模型</b><span data-mirror-models></span></li><li><b>最适合谁</b>运营/产品/咨询/行政/日常高频办公提效</li></ul><div class="tier-box" data-mirror-tiers></div><div class="plan-cta"><a class="button primary full" data-mirror-link target="_blank" rel="noopener">进入办公直连站 →</a><small class="plan-note">Windows、Mac、手机浏览器通用，可先选天卡/周卡试用</small></div></article>
+          <article class="plan-card" data-plan="topup"><div class="plan-tag cool">进阶 / 研发首选 · 官方原版</div><h3>官方原版代充 <small>（官方会员直充个人号）</small></h3><p class="plan-lead">直接充入你自己的官方账号，享官方原生完整生态与历史记忆。</p><div class="price"><strong data-topup-price></strong><span>/ 月起 · 免海外信用卡，透明报价</span></div><ul><li><b>网络要求</b>需自备可访问官网的合规网络环境</li><li><b>账号准备</b>充入你自己的个人官网账号</li><li><b>核心体验</b>官方原生 App、项目记忆、深度研究与高额配额</li><li><b>最适合谁</b>研发/投研/数据分析/重度专业用户</li></ul><div class="tier-box" data-topup-tiers></div><div class="plan-cta"><a class="button outline full" data-topup-link target="_blank" rel="noopener">进入官方代充站 →</a><small class="plan-note">下单前请确认自己可正常打开官方网页</small></div></article>
+        </div><p class="upgrade-note">💡 <b>两站灵活搭配</b>：平时在公司电脑用<strong>办公直连版</strong>免配置随时提效；深度项目、研发编程或需要原生 App 时搭配<strong>官方原版代充</strong>，工作流不断档。</p>
+      </div>
+    </section>
+
+    <section class="section scenarios" id="scenarios" aria-labelledby="scenarios-title"><div class="wrap"><div class="section-heading"><p class="kicker">WORKPLACE USE CASES</p><h2 id="scenarios-title">写字楼里，大家都在用它提效这些事</h2></div><div class="scenario-grid"><article><span>01</span><h3>方案 PPT 与周报邮件</h3><p>快速梳理商业方案大纲、PPT 分页结构、英文商务邮件润色与会议纪要提炼。</p><small>直连版开箱即用 · 告别加班改稿</small></article><article><span>02</span><h3>Excel 公式与数据分析</h3><p>复杂函数公式编写、透视分析思路、数据清洗脚本与业务报表洞察拆解。</p><small>GPT / Claude 双模型协同</small></article><article><span>03</span><h3>行业研报与长文精读</h3><p>长篇 PDF 研报、招股书与英文资料一键提炼核心结论、生成竞品对比表。</p><small>重度长文分析推荐 Plus / Pro</small></article><article><span>04</span><h3>研发提效与自动化</h3><p>代码重构、报错定位、SQL / Python 自动化脚本编写，支持独立 Codex 额度。</p><small>支持 Vibe Code 与官方原版代充</small></article></div></div></section>
+
+    <section class="section steps-section" id="steps" aria-labelledby="steps-title"><div class="wrap"><div class="section-heading"><p class="kicker">GET STARTED</p><h2 id="steps-title">全程不到 3 分钟，不占工作时间</h2></div><div class="tabs" role="tablist"><button type="button" class="tab active" role="tab" aria-selected="true" data-tab="mirror">办公直连版怎么用</button><button type="button" class="tab" role="tab" aria-selected="false" data-tab="topup">官方原版代充怎么充</button></div><div class="steps-grid" id="steps-grid"></div></div></section>
+
+    <section class="section trust-section" id="trust" aria-labelledby="trust-title"><div class="wrap"><div class="section-heading"><p class="kicker">RELIABLE SERVICE</p><h2 id="trust-title">稳定、省心、找得到人</h2></div><div class="trust-grid"><article><span>01</span><h3>稳定维护，售后找得到人</h3><p>专注长线口碑维护，QQ 1 对 1 + 交流群双渠道响应，工作时间遇阻快速协助处理。</p></article><article><span>02</span><h3>透明报价，期内兜底</h3><p>套餐周期、额度与质保规则清晰标注，<span data-warranty></span>，无隐藏加价。</p></article><article><span>03</span><h3>会话隔离，重视隐私</h3><p>直连版独立会话隔离；官方代充直充个人账号并遵守合规操作指引，不触碰你的对话内容。</p></article></div><div class="faq"><h3>职场高频 6 问</h3><div id="faq-list"></div></div></div></section>
+
+    <section class="section support-section" id="support" aria-labelledby="support-title"><div class="wrap"><div class="section-heading"><p class="kicker">HUMAN SUPPORT</p><h2 id="support-title">不确定选哪档，或有团队采购需求？直接联系顾问</h2><p>QQ 适合 1 对 1 选型咨询、团队批量购卡与售后处理，交流群同步使用技巧与最新可用入口。</p></div><div class="support-grid"><article class="support-card"><div class="support-copy"><span class="channel">QQ CONTACT</span><h3>专属顾问 QQ</h3><p>1 对 1 选型 · 团购与售后直达</p><div class="identifier"><b data-qq></b><button type="button" class="copy-button" data-copy="qq">一键复制 QQ 号</button></div><small>添加请备注「职场」，<span data-run-days></span> <span data-hours></span> 在线</small></div></article><article class="support-card"><div class="support-copy"><span class="channel">QQ GROUP</span><h3 data-qq-group-name>AI 代充交流群</h3><p>办公 Prompt 模板 · 防失联公告</p><div class="support-actions"><a class="button primary" data-qq-group-link target="_blank" rel="noopener">点击一键加入 QQ 群 →</a><button type="button" class="copy-button" data-copy="qqGroupUrl">复制加群链接</button></div><small>群内含 PPT/Excel/研报实用指令模板与入口动态通知</small></div></article></div><p class="browser-tip">提示：如在手机 App 内置浏览器点击外部链接受限，点右上角「···」选择「在默认浏览器打开」即可顺畅访问。</p></div></section>
+  </main>
+  <footer><div class="wrap"><strong><span data-brand-en>WorkAI</span> · <span data-brand-zh>职效 AI</span></strong><p>© 2026 WorkAI · 职场 AI 工具导览与订阅服务</p><small>免责声明：本站仅提供 AI 工具选型导览、直连访问入口与合规代订阅信息说明，请遵守所在企业信息安全规范与相关法律法规合理使用 AI 工具。</small></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+:root {
+  --bg: #f4f6f9;
+  --bg-tint: #e8eef4;
+  --surface: #ffffff;
+  --line: rgba(15, 41, 66, 0.12);
+  --line-strong: rgba(15, 41, 66, 0.24);
+  --text: #111b27;
+  --muted: #4b5b6c;
+  --navy: #0f2942;
+  --navy-hover: #091c2f;
+  --navy-soft: #e6eff6;
+  --gold: #0e6b7c;
+  --gold-bright: #5ad0e0;
+  --gold-soft: #e6f6f8;
+  --sky: #164e63;
+  --sky-soft: #e7f2f8;
+  --shadow-sm: 0 6px 20px rgba(12, 31, 51, 0.05);
+  --shadow-md: 0 14px 36px rgba(12, 31, 51, 0.09);
+}
+
+body {
+  background:
+    radial-gradient(920px 460px at 8% -6%, rgba(15, 41, 66, 0.07), transparent 62%),
+    radial-gradient(760px 420px at 92% 4%, rgba(14, 107, 124, 0.07), transparent 60%),
+    var(--bg);
+}
+
+.brand-mark {
+  background: linear-gradient(135deg, #123656, #0b1f33);
+  box-shadow: 0 4px 12px rgba(15, 41, 66, 0.24);
+}
+
+.hero a:focus-visible,
+.hero button:focus-visible {
+  outline-color: var(--gold-bright);
+}
+
+.hero-art {
+  background: #091522;
+  border-color: rgba(15, 41, 66, 0.22);
+  box-shadow: 0 24px 58px rgba(9, 25, 42, 0.22);
+}
+
+.hero-art img {
+  object-position: 72% center;
+}
+
+.hero-overlay {
+  background:
+    linear-gradient(90deg, rgba(8, 19, 32, 0.9) 0%, rgba(10, 24, 40, 0.62) 44%, rgba(10, 24, 40, 0.06) 76%),
+    linear-gradient(0deg, rgba(8, 19, 32, 0.5), transparent 46%);
+}
+
+.hero-content {
+  color: #ffffff;
+}
+
+.eyebrow {
+  border-color: rgba(90, 208, 224, 0.42);
+  background: rgba(9, 25, 42, 0.76);
+  color: #bceef5;
+}
+
+.eyebrow i {
+  background: var(--gold-bright);
+  box-shadow: 0 0 12px var(--gold-bright);
+}
+
+h1 {
+  color: #ffffff;
+}
+
+h1 em {
+  color: #9be7f2;
+}
+
+.hero-copy {
+  color: #dbe7f4;
+}
+
+.hero-copy strong {
+  color: #ffffff;
+}
+
+.hero .button.primary {
+  background: #ffffff;
+  color: var(--navy);
+  box-shadow: 0 10px 24px rgba(8, 19, 32, 0.28);
+}
+
+.hero .button.primary:hover {
+  background: #eef5fb;
+}
+
+.hero .button.secondary {
+  border-color: rgba(255, 255, 255, 0.36);
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.hero .button.secondary:hover {
+  border-color: rgba(255, 255, 255, 0.64);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.hero-hint {
+  color: #b7cce0;
+  font-weight: 400;
+}
+
+.recommendation {
+  border-color: rgba(14, 107, 124, 0.34);
+  color: #0b4f5c;
+  background: var(--gold-soft);
+}
+
+.plan-tag.warm {
+  color: #0b525f;
+  background: var(--gold-soft);
+  border-color: rgba(14, 107, 124, 0.24);
+}
+
+.quiz-card {
+  background: linear-gradient(135deg, #ffffff 0%, #edf4f9 100%);
+}
+
+footer {
+  background: #eaeff5;
+}
+
+@media (max-width: 760px) {
+  .hero-art img {
+    object-position: 74% 25%;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(0deg, rgba(8, 19, 32, 0.94) 0%, rgba(10, 24, 40, 0.74) 56%, rgba(10, 24, 40, 0.14) 84%, rgba(10, 24, 40, 0.06) 100%);
+  }
+}
