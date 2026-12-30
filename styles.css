@@ -34,7 +34,7 @@ body {
     radial-gradient(760px 420px at 92% 4%, rgba(181, 116, 16, 0.06), transparent 60%),
     var(--bg);
   color: var(--text);
-  font-family: 'DM Sans', 'Noto Sans SC', sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Segoe UI', sans-serif;
   line-height: 1.6;
 }
 
