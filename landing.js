@@ -92,15 +92,18 @@ export function initLanding({ siteConfig, content }) {
   const quizOptions = $('#quiz-options');
   const quizNext = $('#quiz-next');
 
-  function highlight(plan, message) {
+  const prefersReducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)');
+
+  function highlight(plan, message, { block = 'nearest' } = {}) {
     Object.values(plans).forEach((card) => card && card.classList.remove('highlight'));
-    if (plans[plan]) {
-      plans[plan].classList.add('highlight');
-      plans[plan].scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    }
     if (recommendation) {
       recommendation.hidden = false;
       recommendation.textContent = message;
+    }
+    if (plans[plan]) {
+      plans[plan].classList.add('highlight');
+      const behavior = prefersReducedMotion?.matches ? 'auto' : 'smooth';
+      plans[plan].scrollIntoView({ behavior, block });
     }
   }
 
@@ -143,11 +146,10 @@ export function initLanding({ siteConfig, content }) {
   });
 
   $$('[data-route]').forEach((button) => {
-    button.addEventListener('click', () => {
+    button.addEventListener('click', (event) => {
+      event.preventDefault();
       const target = button.dataset.route;
-      setTimeout(() => {
-        highlight(target, content.quiz.routeHints[target]);
-      }, 450);
+      highlight(target, content.quiz.routeHints[target], { block: 'start' });
     });
   });
 
